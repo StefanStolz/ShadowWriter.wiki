@@ -10,7 +10,7 @@ The Project Files Generator creates strongly-typed wrappers for embedded resourc
 This feature requires explicit opt-in. To enable it, add the following property to your `.csproj` file:
 
 ```xml  
-<ShadowWriter_EnableEmbeddedResources>true</ ShadowWriter_EnableEmbeddedResources>
+<ShadowWriter_EnableEmbeddedResources>true</ShadowWriter_EnableEmbeddedResources>
 ```
 
 
